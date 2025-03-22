@@ -1,0 +1,56 @@
+How to build Mumble 1.4.287
+
+1. Visual Studio 2022
+old version: 17.12.4
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+
+env setting ( search x64 naitve ):
+"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+
+Upgrade to 17.13.4
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+
+C:\Program Files\Microsoft Visual Studio\2022\Community>ninja --version
+1.12.1
+
+C:\Program Files\Microsoft Visual Studio\2022\Community>cmake --version
+cmake version 3.30.5-msvc23
+
+2. Build document
+Refer to document:
+https://github.com/mumble-voip/mumble/blob/v1.4.287/docs/dev/build-instructions/build_static.md
+[
+...
+Important: If you want to include the Ice RPC framework support when building the server, 
+you have to also use vcpkg to install zeroc-ice. 
+At the moment Ice can't be built using cmake though and therefore there does not exists a native vcpkg port (install target) for it.
+]
+
+https://github.com/mumble-voip/vcpkg/releases/tag/2025-02
+https://github.com/mumble-voip/vcpkg/archive/refs/tags/2025-02.zip
+
+https://github.com/mumble-voip/mumble/archive/refs/tags/v1.4.287.zip
+
+rename
+vcpkg-2025-02\ports\zeroc-ice to vcpkg-2025-02\ports\zeroc-ice_old
+
+rename
+vcpkg-2025-02\ports\zeroc-ice-mumble to vcpkg-2025-02\ports\zeroc-ice
+
+Then 
+vcpkg install zeroc-ice --triplet x64-windows-static-md
+
+3. build vcpkg ( take several hours, use space > 50G )
+Use powershell to run
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+Then run
+mumble-1.4.287\scripts\vcpkg\get_mumble_dependencies.ps1
+
+4. 
+Make a build folder under mumble-1.4.287, then 
+cmake -G "Ninja" "-DVCPKG_TARGET_TRIPLET=x64-windows-static-md" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=<vcpkg_root>/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=<vcpkg_root>/installed/x64-windows-static-md" "-DCMAKE_BUILD_TYPE=Release" ..
+
+
+
