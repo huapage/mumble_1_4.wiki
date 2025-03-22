@@ -30,6 +30,7 @@ cmake version 3.30.5-msvc23
 Refer to document:
 
 https://github.com/mumble-voip/mumble/blob/v1.4.287/docs/dev/build-instructions/build_static.md
+
 [
 
 ...
