@@ -73,6 +73,8 @@ Then run
 
 mumble-1.4.287\scripts\vcpkg\get_mumble_dependencies.ps1
 
+You can change the vcpkg folder path in the script ( to use a folder which has enough free space ).
+
 ## 4. Build mumble
 
 Make a build folder under mumble-1.4.287
