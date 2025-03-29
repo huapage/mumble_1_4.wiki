@@ -2,19 +2,27 @@ Refer to:
 https://github.com/mumble-voip/mumble/blob/master/docs/dev/build-instructions/build_macos.md
 
 Environment setting
+
 set_env.sh, can put to home folder.
 
 export LDFLAGS="-L/opt/homebrew/opt/qt@5/lib"
+
 export CPPFLAGS="-I/opt/homebrew/opt/qt@5/include"
+
 export PKG_CONFIG_PATH="/opt/homebrew/opt/qt@5/lib/pkgconfig"
+
 export CMKAE_PREFIX_PATH="/opt/homebrew/opt/qt@5"
+
 env | grep qt
 
 run with 
+
 . ~/set_env.sh
 
 Also need to add to path.
+
 e.g.
+
 PATH=/opt/homebrew/opt/qt@5/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:..
 
 
