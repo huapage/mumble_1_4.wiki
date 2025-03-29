@@ -91,8 +91,13 @@ then
 
 cmake -G "Ninja" "-DVCPKG_TARGET_TRIPLET=x64-windows-static-md" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=<vcpkg_root>/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=<vcpkg_root>/installed/x64-windows-static-md" "-DCMAKE_BUILD_TYPE=Release" ..
 
-
 Then use ninja to build.
+
+Release build by default don't have debug symbols. If want to debug can udpate the generated build.ninja file.
+
+Change /Ox to /Od, remove /O2
+
+In link part add /debug ( static library no need add /debug )
 
 
 
