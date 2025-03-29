@@ -93,14 +93,32 @@ cmake -G "Ninja" "-DVCPKG_TARGET_TRIPLET=x64-windows-static-md" "-Dstatic=ON" "-
 
 Then use ninja to build.
 
-Release build by default don't have debug symbols. If want to debug can update the generated build.ninja file.
+Release build by default don't have debug symbols. 
 
-Change /Ox to /Od, remove /O2
+If want to debug, can update
 
-In link part add /debug ( static library no need add /debug )
+C:\github\mumble_1_4_287\cmake\compiler.cmake
 
-Then run
-ninja
+`
+if(MSVC)
+	add_compile_options(
+		"$<$<CONFIG:Release>:/Ox>"
+		"$<$<CONFIG:Release>:/fp:fast>"
+	)
+`
+-->
 
+`
+if(MSVC)
+`
+
+Change 
+
+C:\github\mumble_1_4_287\build_n\CMakeCache.txt
+
+change /O2 to /Od
+In link part add /debug
+
+Then run cmake and ninja
 
 
