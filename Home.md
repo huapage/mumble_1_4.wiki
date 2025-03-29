@@ -120,10 +120,6 @@ Remove /O2, change /Ob2 to /Od
 
 In link part add /debug
 
-(Not sure if this way is good or not)
-
-Then run cmake and ninja
-
 //Flags used by the linker during all build types.
 
 CMAKE_EXE_LINKER_FLAGS:STRING=/machine:x64 /debug
@@ -141,3 +137,9 @@ CMAKE_MODULE_LINKER_FLAGS:STRING=/machine:x64 /debug
 // during all build types.
 
 CMAKE_SHARED_LINKER_FLAGS:STRING=/machine:x64 /debug
+
+
+(Not sure if this way is good or not)
+
+Then run cmake and ninja
+
