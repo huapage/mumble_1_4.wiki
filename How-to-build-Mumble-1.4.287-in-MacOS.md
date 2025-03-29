@@ -15,7 +15,26 @@ export CMKAE_PREFIX_PATH="/opt/homebrew/opt/qt@5"
 
 env | grep qt
 
-run with 
+run with
+
+. ~/sen_env.sh
+
+in build folder, run the following commands:
+
+cmake .. -Dserver=OFF -Dice=OFF
+( if you don't want to build server )
+
+cmake --build .
+
+
+
+bool SelfSignedCertificate::generate(CertificateType certificateType, QString clientCertName, QString clientCertEmail,
+                                                                         QSslCertificate &qscCert, QSslKey &qskKey) {
+ ...
+        //if (CRYPTO_mem_ctrl(CRYPTO_MEM_CHECK_ON) == -1) {
+        //      ok = false;
+        //      goto out;
+        //}
 
 . ~/set_env.sh
 
