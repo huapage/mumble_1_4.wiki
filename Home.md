@@ -77,6 +77,8 @@ You can change the vcpkg folder path in the script ( to use a folder which has e
 
 ## 4. Build mumble
 
+git clone https://github.com/mumble-voip/mumble.git mumble_1_4_287 --branch v1.4.287 --single-branch --recursive
+
 Make a build folder under mumble-1.4.287
 
 then 
