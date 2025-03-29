@@ -116,7 +116,7 @@ Change
 
 C:\github\mumble_1_4_287\build_n\CMakeCache.txt
 
-Remove /O2, change /Ob2 to /Od
+Remove /O2, change /Ob2 to /Od /Zi
 
 In link part add /debug
 
