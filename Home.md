@@ -73,7 +73,13 @@ Then run
 
 mumble-1.4.287\scripts\vcpkg\get_mumble_dependencies.ps1
 
-You can change the vcpkg folder path in the script ( to use a folder which has enough free space ).
+You can edit the script to change the vcpkg folder path in the script ( to use a folder which has enough free space ).
+e.g. Change to c:\vcpkg
+
+Not sure if need to set environment variables, e.g.
+VCPKG_DEFAULT_TRIPLET=x64-windows-static-md
+VCPKG_ROOT=c:\vcpkg
+
 
 ## 4. Build mumble
 
