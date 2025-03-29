@@ -25,5 +25,6 @@ e.g.
 
 PATH=/opt/homebrew/opt/qt@5/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:..
 
-
+got an error said cannot find ice, can use the following way to solve:
+cmake .. -Dserver=OFF -Dice=OFF
 
