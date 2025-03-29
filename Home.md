@@ -116,9 +116,13 @@ Change
 
 C:\github\mumble_1_4_287\build_n\CMakeCache.txt
 
-change /O2 to /Od
+Remove /O2, change /Ob2 to /Od
+
 In link part add /debug
 
+(Not sure if this way is good or not)
+
 Then run cmake and ninja
+
 
 
