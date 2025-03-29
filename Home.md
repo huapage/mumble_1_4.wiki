@@ -124,5 +124,20 @@ In link part add /debug
 
 Then run cmake and ninja
 
+//Flags used by the linker during all build types.
+
+CMAKE_EXE_LINKER_FLAGS:STRING=/machine:x64 /debug
 
 
+//Flags used by the linker during the creation of modules during
+
+// all build types.
+
+CMAKE_MODULE_LINKER_FLAGS:STRING=/machine:x64 /debug
+
+
+//Flags used by the linker during the creation of shared libraries
+
+// during all build types.
+
+CMAKE_SHARED_LINKER_FLAGS:STRING=/machine:x64 /debug
