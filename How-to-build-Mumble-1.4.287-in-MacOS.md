@@ -1,6 +1,9 @@
 Refer to:
 https://github.com/mumble-voip/mumble/blob/master/docs/dev/build-instructions/build_macos.md
 
+Source code:
+git clone https://github.com/mumble-voip/mumble.git mumble_1_4_287 --branch v1.4.287 --single-branch --recursive
+
 Environment setting
 
 set_env.sh, can put to home folder.
