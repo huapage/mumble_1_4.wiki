@@ -87,7 +87,7 @@ git clone https://github.com/mumble-voip/mumble.git mumble_1_4_287 --branch v1.4
 
 Make a build folder under mumble-1.4.287
 
-then 
+In visual studio 2022 x64 Native command line console, run the following command.
 
 cmake -G "Ninja" "-DVCPKG_TARGET_TRIPLET=x64-windows-static-md" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=<vcpkg_root>/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=<vcpkg_root>/installed/x64-windows-static-md" "-DCMAKE_BUILD_TYPE=Release" ..
 
