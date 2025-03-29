@@ -93,11 +93,14 @@ cmake -G "Ninja" "-DVCPKG_TARGET_TRIPLET=x64-windows-static-md" "-Dstatic=ON" "-
 
 Then use ninja to build.
 
-Release build by default don't have debug symbols. If want to debug can udpate the generated build.ninja file.
+Release build by default don't have debug symbols. If want to debug can update the generated build.ninja file.
 
 Change /Ox to /Od, remove /O2
 
 In link part add /debug ( static library no need add /debug )
+
+Then run
+ninja
 
 
 
