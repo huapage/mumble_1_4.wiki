@@ -20,7 +20,7 @@ env | grep qt
 
 run with
 
-. ~/sen_env.sh
+. ~/set_env.sh
 
 in build folder, run the following commands:
 
