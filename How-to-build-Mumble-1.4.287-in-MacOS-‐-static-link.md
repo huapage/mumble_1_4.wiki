@@ -6,6 +6,12 @@ https://github.com/mumble-voip/vcpkg/releases/download/2024-05/mumble_env.x64-os
 
 extract to home folder, renaem as mumble_env_2024
 
+https://stackoverflow.com/questions/69803659/what-is-the-proper-way-to-build-for-macos-x86-64-using-cmake-on-apple-m1-arm
+
+In CMakeLists.txt file, add
+
+set(CMAKE_OSX_ARCHITECTURES "x86_64" CACHE INTERNAL "" FORCE)
+
 Then make a build folder.
 
 May need to copy some qt5 resources from vcpkg x64-osx-release to x64-osx
