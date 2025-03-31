@@ -1,3 +1,5 @@
+Tested under Apple M2 chip, macOS version 13.3.1
+
 Use prebuild library.
 
 https://github.com/mumble-voip/vcpkg/releases/download/2024-05/mumble_env.x64-osx-release.2024-05-19.5eaf0d45f.tar.xz
