@@ -1,4 +1,6 @@
-Tested under Apple M2 chip, macOS version 13.3.1
+Tested under Apple M2 chip, macOS version 13.3.1 ( copy some qt5 resources from vcpkg x64-osx-release to x64-osx )
+
+And UTM virtual machine, macOS version 15.3.2    ( No need to copy some qt5 resources from vcpkg x64-osx-release to x64-osx )
 
 Install brew.
 
