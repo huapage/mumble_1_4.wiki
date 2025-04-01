@@ -26,7 +26,7 @@ May need to copy some qt5 resources from vcpkg x64-osx-release to x64-osx
 
 run
 
-cmake "-DVCPKG_TARGET_TRIPLET=x64-osx-release" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=~/mumble_env_2024/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=~/mumble_env_2024/installed/x64-osx-release" "-DCMAKE_BUILD_TYPE=Release" ..
+`cmake "-DVCPKG_TARGET_TRIPLET=x64-osx-release" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=~/mumble_env_2024/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=~/mumble_env_2024/installed/x64-osx-release" "-DCMAKE_BUILD_TYPE=Release" ..`
 
 then
 
